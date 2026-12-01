@@ -1,4 +1,4 @@
 README
 
-《CSS》是一本提綱 CSS 編程語言的筆記本。
+《Fundamentals of CSS》是一本解釋 CSS 編程語言基礎的書。
 
